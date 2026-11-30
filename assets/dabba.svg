@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 320" width="260" height="320">
+  <defs>
+    <linearGradient id="steelBody" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#AAB4C0"/>
+      <stop offset="22%" stop-color="#E7ECF1"/>
+      <stop offset="44%" stop-color="#FFFFFF"/>
+      <stop offset="72%" stop-color="#D2DAE3"/>
+      <stop offset="100%" stop-color="#9BA6B3"/>
+    </linearGradient>
+    <linearGradient id="steelLid" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#97A2AF"/>
+      <stop offset="35%" stop-color="#F5F8FA"/>
+      <stop offset="68%" stop-color="#CDD6E0"/>
+      <stop offset="100%" stop-color="#8B96A4"/>
+    </linearGradient>
+    <linearGradient id="brassAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFD24C"/>
+      <stop offset="100%" stop-color="#E08B08"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft table shadow -->
+  <ellipse cx="130" cy="296" rx="84" ry="12" fill="#4A2C1D" opacity="0.16"/>
+
+  <!-- Cute rising steam wisps -->
+  <path d="M98 22 Q91 12 98 4" fill="none" stroke="#9C4106" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/>
+  <path d="M162 24 Q169 14 162 6" fill="none" stroke="#9C4106" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- Top curved steel handle -->
+  <path d="M88 66 C88 20, 172 20, 172 66" fill="none" stroke="#2B1810" stroke-width="11" stroke-linecap="round"/>
+  <path d="M88 66 C88 20, 172 20, 172 66" fill="none" stroke="#E4EAF0" stroke-width="5.5" stroke-linecap="round"/>
+  <rect x="112" y="23" width="36" height="14" rx="7" fill="url(#brassAccent)" stroke="#2B1810" stroke-width="2.5"/>
+
+  <!-- Side carrier frame rods -->
+  <path d="M56 76 L56 266 Q56 274 64 274" fill="none" stroke="#2B1810" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M56 76 L56 266 Q56 274 64 274" fill="none" stroke="#D2DAE3" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M204 76 L204 266 Q204 274 196 274" fill="none" stroke="#2B1810" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M204 76 L204 266 Q204 274 196 274" fill="none" stroke="#D2DAE3" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Top Lid Dome -->
+  <path d="M62 84 C62 62, 198 62, 198 84 Z" fill="url(#steelLid)" stroke="#2B1810" stroke-width="3"/>
+  <rect x="58" y="81" width="144" height="11" rx="5.5" fill="url(#brassAccent)" stroke="#2B1810" stroke-width="2.5"/>
+
+  <!-- Tier 3 (Top - Cute smiling tiffin face!) -->
+  <rect x="66" y="92" width="128" height="56" rx="10" fill="url(#steelBody)" stroke="#2B1810" stroke-width="3"/>
+  <rect x="64" y="92" width="132" height="9" rx="4.5" fill="#E06D1B" stroke="#2B1810" stroke-width="2.2"/>
+  <circle cx="90" cy="123" r="10" fill="#E06D1B" stroke="#2B1810" stroke-width="2"/>
+  <text x="90" y="127" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#FFF8EC">3</text>
+  <!-- Cute smiling eyes & blush on Tier 3 -->
+  <circle cx="122" cy="120" r="3" fill="#2B1810"/>
+  <circle cx="152" cy="120" r="3" fill="#2B1810"/>
+  <ellipse cx="115" cy="126" rx="4" ry="2.2" fill="#E88D96" opacity="0.8"/>
+  <ellipse cx="159" cy="126" rx="4" ry="2.2" fill="#E88D96" opacity="0.8"/>
+  <path d="M131 124 Q137 131 143 124" fill="none" stroke="#2B1810" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- Tier 2 (Middle - Turmeric lid + cute star tag) -->
+  <rect x="66" y="152" width="128" height="56" rx="10" fill="url(#steelBody)" stroke="#2B1810" stroke-width="3"/>
+  <rect x="64" y="152" width="132" height="9" rx="4.5" fill="#F2A900" stroke="#2B1810" stroke-width="2.2"/>
+  <circle cx="90" cy="183" r="10" fill="#F2A900" stroke="#2B1810" stroke-width="2"/>
+  <text x="90" y="187" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#2B1810">2</text>
+  <rect x="110" y="174" width="66" height="18" rx="9" fill="#FFF8EC" stroke="#2B1810" stroke-width="2"/>
+  <path d="M120 183 H166" stroke="#E06D1B" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Tier 1 (Bottom - Pink lid + tiny heart) -->
+  <rect x="66" y="212" width="128" height="62" rx="12" fill="url(#steelBody)" stroke="#2B1810" stroke-width="3"/>
+  <rect x="64" y="212" width="132" height="9" rx="4.5" fill="#D46A78" stroke="#2B1810" stroke-width="2.2"/>
+  <circle cx="90" cy="245" r="10" fill="#D46A78" stroke="#2B1810" stroke-width="2"/>
+  <text x="90" y="249" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#FFF8EC">1</text>
+  <rect x="110" y="236" width="66" height="18" rx="9" fill="#FFF8EC" stroke="#2B1810" stroke-width="2"/>
+  <path d="M120 245 H166" stroke="#4A2C1D" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Side brass clamps -->
+  <rect x="49" y="142" width="14" height="22" rx="5" fill="url(#brassAccent)" stroke="#2B1810" stroke-width="2.2"/>
+  <rect x="197" y="142" width="14" height="22" rx="5" fill="url(#brassAccent)" stroke="#2B1810" stroke-width="2.2"/>
+
+  <!-- Sparkle stars -->
+  <path d="M218 96 L221 103 L228 106 L221 109 L218 116 L215 109 L208 106 L215 103 Z" fill="#F2A900" stroke="#2B1810" stroke-width="1.5"/>
+  <circle cx="40" cy="112" r="4" fill="#E88D96" stroke="#2B1810" stroke-width="1.5"/>
+</svg>

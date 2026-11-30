@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404: This dabba went to the wrong address — Dabba Delivery</title>
+  <meta name="description" content="404 Page Not Found — Unpack the three-tier Indian tiffin carrier to find your way back home.">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/translations.js" defer></script>
+  <script src="/audio.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Decorative ambient elements (hidden from assistive technology) -->
+  <div class="bg-decorations" aria-hidden="true">
+    <img class="bg-float bg-float--receipt-1" src="/assets/decorations/receipt.svg" alt="">
+    <img class="bg-float bg-float--marigold-1" src="/assets/decorations/marigold.svg" alt="">
+    <img class="bg-float bg-float--marigold-2" src="/assets/decorations/marigold.svg" alt="">
+    <img class="bg-float bg-float--receipt-2" src="/assets/decorations/receipt.svg" alt="">
+    <img class="bg-float bg-float--bicycle" src="/assets/decorations/bicycle.svg" alt="">
+    <img class="bg-float bg-float--chai" src="/assets/decorations/chai.svg" alt="">
+    <span class="bg-star bg-star--1">✦</span>
+    <span class="bg-star bg-star--2">✿</span>
+    <span class="bg-star bg-star--3">✦</span>
+  </div>
+
+  <div class="page-shell">
+    <header class="site-header">
+      <a href="/" class="brand">
+        <img class="brand-mark" src="/assets/favicon.svg" alt="" width="38" height="38">
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brandName">The Dabba Delivery Co.</span>
+          <span class="brand-sub" data-i18n="brandSub">Mumbai-style route care • Est. off-by-one</span>
+        </span>
+      </a>
+
+      <div class="header-controls">
+        <span id="delivery-status-pill" class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="delivery-status-text" data-i18n="statusLost">Route check: 404</span>
+        </span>
+
+        <div class="lang-group" role="group" aria-label="Language switcher">
+          <button type="button" class="pill-btn" data-lang-choice="en" lang="en" aria-pressed="true">English</button>
+          <button type="button" class="pill-btn" data-lang-choice="hi" lang="hi" aria-pressed="false">हिन्दी</button>
+          <button type="button" class="pill-btn" data-lang-choice="kn" lang="kn" aria-pressed="false">ಕನ್ನಡ</button>
+        </div>
+
+        <button
+          type="button"
+          id="sound-toggle-btn"
+          class="pill-btn sound-btn"
+          aria-pressed="false"
+          aria-label="Sound effects are off. Activate to turn sound on."
+        >
+          <span aria-hidden="true">🔔</span>
+          <span id="sound-toggle-label" data-i18n="soundOff">Sound: Off</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <div id="offline-banner" class="offline-banner" role="status" hidden>
+        <span aria-hidden="true">📦</span>
+        <span data-i18n="offlineBanner">You appear to be offline. Bhaiya pulled this 404 tiffin from his backup carrier.</span>
+      </div>
+
+      <section class="hero-404" aria-labelledby="page-heading">
+        <p class="error-kicker" data-i18n="kicker">HTTP 404 • Address Not Found</p>
+        <h1 id="page-heading" class="hero-title" data-i18n="heading">
+          404: This dabba went to the wrong address.
+        </h1>
+        <p class="hero-subtitle" data-i18n="subtitle">
+          The page you asked for is not here. Our delivery bhaiya seems to have read the address off by one. Sorry!
+        </p>
+
+        <!-- Primary recovery navigation always visible and positioned before decorative interaction -->
+        <nav class="nav-actions" aria-label="Primary recovery navigation">
+          <a href="/" id="home-btn" class="btn btn-primary" data-i18n="homeBtn">Take me home</a>
+          <a href="/" id="back-btn" class="btn btn-secondary" data-i18n="backBtn">Go back</a>
+        </nav>
+
+        <!-- Easy One-Tap Sound Activation Bar (OFF by default until clicked) -->
+        <div id="easy-sound-bar" class="sound-quick-bar">
+          <span aria-hidden="true">🔔</span>
+          <span id="easy-sound-text" data-i18n="soundPromptOff">Want cute steel tiffin clinks &amp; bicycle bells?</span>
+          <button
+            type="button"
+            id="easy-sound-btn"
+            class="sound-quick-btn"
+            aria-pressed="false"
+            aria-label="Sound effects are off. Activate to turn sound on."
+          >
+            Enable Sound
+          </button>
+        </div>
+      </section>
+
+      <section id="dabba-experience" class="dabba-stage" aria-label="Interactive three-tier tiffin carrier">
+        <div id="dabba-live-region" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+        <div id="celebration-layer" class="celebration-layer" aria-hidden="true"></div>
+
+        <!-- Visual Interactive Dabba Column -->
+        <div class="dabba-visual-col">
+          <p class="unpack-hint" data-i18n="unpackHint">Unpack the 3 tiers from bottom to top ↑</p>
+
+          <!-- Physical Delivery Tag -->
+          <div class="delivery-tag-wrap">
+            <div id="delivery-tag-box" class="delivery-tag">
+              <span class="tag-caption" data-i18n="tagCaption">Delivery Tag • Requested Address</span>
+              <div class="tag-path-row">
+                <span aria-hidden="true">🏷️</span>
+                <span id="tag-path-visual" class="tag-path-visual" aria-hidden="true">/unknown-address</span>
+                <span id="tag-path-full" class="sr-only">/unknown-address</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tiffin-scene">
+            <div class="bhaiya-figure">
+              <img
+                id="bhaiya-img"
+                src="/assets/bhaiya.svg"
+                alt="Friendly delivery bhaiya in a courier cap holding an n-1 route slip with an apologetic smile"
+                width="118"
+                height="129"
+              >
+            </div>
+
+            <div id="dabba-carrier" class="dabba-carrier">
+              <svg class="steam-group" viewBox="0 0 80 34" aria-hidden="true">
+                <path class="steam-wisp" d="M26 28 C20 20, 32 14, 26 4"/>
+                <path class="steam-wisp steam-wisp--2" d="M52 30 C46 21, 58 14, 52 5"/>
+              </svg>
+
+              <!-- Top Steel Handle & Dome Lid -->
+              <svg class="dabba-handle-svg" viewBox="0 0 186 58" aria-hidden="true">
+                <path d="M52 44 C52 10, 134 10, 134 44" fill="none" stroke="#2B1810" stroke-width="10" stroke-linecap="round"/>
+                <path d="M52 44 C52 10, 134 10, 134 44" fill="none" stroke="#D7DFE7" stroke-width="4.5" stroke-linecap="round"/>
+                <rect x="75" y="13" width="36" height="10" rx="5" fill="#F2A900" stroke="#2B1810" stroke-width="2.2"/>
+                <path d="M22 52 C22 36, 164 36, 164 52 Z" fill="#DDE4EC" stroke="#2B1810" stroke-width="2.8"/>
+                <rect x="16" y="48" width="154" height="8" rx="4" fill="#F2A900" stroke="#2B1810" stroke-width="2.4"/>
+              </svg>
+
+              <!-- Three Tiers in DOM unlock order (1 -> 2 -> 3), visually stacked bottom-to-top -->
+              <div class="tier-stack">
+                <button
+                  type="button"
+                  id="tier-btn-1"
+                  class="tier-btn"
+                  data-tier="1"
+                  aria-expanded="false"
+                  aria-disabled="false"
+                  aria-controls="tier-card-1"
+                >
+                  <span class="tier-badge" aria-hidden="true">1</span>
+                  <span class="tier-label-wrap">
+                    <span class="tier-title" data-i18n="tier1Name">Tier 1: The Apology</span>
+                    <span class="tier-state">Tap to open</span>
+                  </span>
+                  <img class="tier-mini-icon" src="/assets/decorations/chai.svg" alt="" width="30" height="24">
+                </button>
+
+                <button
+                  type="button"
+                  id="tier-btn-2"
+                  class="tier-btn"
+                  data-tier="2"
+                  aria-expanded="false"
+                  aria-disabled="true"
+                  aria-controls="tier-card-2"
+                >
+                  <span class="tier-badge" aria-hidden="true">2</span>
+                  <span class="tier-label-wrap">
+                    <span class="tier-title" data-i18n="tier2Name">Tier 2: The Redelivery</span>
+                    <span class="tier-state">Locked — open lower tier first</span>
+                  </span>
+                  <img class="tier-mini-icon" src="/assets/decorations/bicycle.svg" alt="" width="30" height="21">
+                </button>
+
+                <button
+                  type="button"
+                  id="tier-btn-3"
+                  class="tier-btn"
+                  data-tier="3"
+                  aria-expanded="false"
+                  aria-disabled="true"
+                  aria-controls="tier-card-3"
+                >
+                  <span class="tier-badge" aria-hidden="true">3</span>
+                  <span class="tier-label-wrap">
+                    <span class="tier-title" data-i18n="tier3Name">Tier 3: Delivery Complete</span>
+                    <span class="tier-state">Locked — open lower tier first</span>
+                  </span>
+                  <img class="tier-mini-icon" src="/assets/decorations/stamp.svg" alt="" width="30" height="24">
+                </button>
+              </div>
+            </div>
+
+            <!-- Hidden Easter Egg Character -->
+            <button
+              type="button"
+              id="mouse-egg-btn"
+              class="mouse-egg-btn"
+              aria-expanded="false"
+              aria-controls="mouse-secret-toast"
+              aria-label="Tiny spice mouse hiding behind the tiffin cloth bag. Activate to discover secret."
+            >
+              <img src="/assets/mouse.svg" alt="" width="56" height="56">
+              <span class="mouse-egg-tag" data-i18n="mouseTag">Peek!</span>
+            </button>
+          </div>
+
+          <!-- Cute Courier Route Doodles -->
+          <div class="scene-doodle-row" aria-hidden="true">
+            <img class="scene-doodle-item" src="/assets/decorations/bicycle.svg" alt="" width="58" height="41">
+            <span class="scene-doodle-caption">✿ Mumbai-style tiffin care • Extra chutney inside ✿</span>
+            <img class="scene-doodle-item" src="/assets/decorations/marigold.svg" alt="" width="34" height="34">
+          </div>
+        </div>
+
+        <!-- Revealed Tier Contents & Controls Column -->
+        <div class="dabba-panel-col">
+          <div class="progress-bar-row">
+            <span class="progress-text">
+              <span data-i18n="progressLabel">Tiers unpacked:</span>
+              <span id="progress-count">0/3</span>
+            </span>
+            <div class="progress-pips" aria-hidden="true">
+              <span id="progress-pip-1" class="pip"></span>
+              <span id="progress-pip-2" class="pip"></span>
+              <span id="progress-pip-3" class="pip"></span>
+            </div>
+          </div>
+
+          <div class="tier-cards">
+            <!-- Tier 1 Card -->
+            <article id="tier-card-1" class="tier-card" aria-labelledby="tier1-heading">
+              <div class="tier-card-head">
+                <h2 id="tier1-heading" class="tier-card-heading" data-i18n="tier1Title">Tier 1 — Bhaiya's Apology Note</h2>
+                <span class="tier-card-chip" data-i18n="tier1Chip">Bottom Dabba</span>
+              </div>
+              <p class="tier-card-placeholder" data-i18n="tier1Placeholder">
+                Open the bottom tier to read bhaiya's note.
+              </p>
+              <div class="tier-card-body" hidden>
+                <div class="tier-reveal-layout">
+                  <img class="tier-reveal-art" src="/assets/decorations/chai.svg" alt="" width="68" height="54" aria-hidden="true">
+                  <div class="tier-reveal-copy">
+                    <p class="apology-note" data-i18n="tier1Note">
+                      "Oops! Address off by one. I counted from 1 while the street started at 0. I am terribly sorry!"
+                    </p>
+                    <p data-i18n="tier1Extra">
+                      Packed inside: one warm masala chai biscuit and a hastily scribbled apology slip.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Tier 2 Card -->
+            <article id="tier-card-2" class="tier-card" aria-labelledby="tier2-heading">
+              <div class="tier-card-head">
+                <h2 id="tier2-heading" class="tier-card-heading" data-i18n="tier2Title">Tier 2 — Smart Redelivery Desk</h2>
+                <span class="tier-card-chip" data-i18n="tier2Chip">Middle Dabba</span>
+              </div>
+              <p class="tier-card-placeholder" data-i18n="tier2Placeholder">
+                Open the middle tier after Tier 1 to check corrected routes.
+              </p>
+              <div class="tier-card-body" hidden>
+                <div class="tier-reveal-layout">
+                  <img class="tier-reveal-art" src="/assets/decorations/bicycle.svg" alt="" width="68" height="48" aria-hidden="true">
+                  <div id="tier2-suggestion-area" class="suggestion-box tier-reveal-copy"></div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Tier 3 Card -->
+            <article id="tier-card-3" class="tier-card" aria-labelledby="tier3-heading">
+              <div class="tier-card-head">
+                <h2 id="tier3-heading" class="tier-card-heading" data-i18n="tier3Title">Tier 3 — Delivery Confirmation</h2>
+                <span class="tier-card-chip" data-i18n="tier3Chip">Top Dabba</span>
+              </div>
+              <p class="tier-card-placeholder" data-i18n="tier3Placeholder">
+                Open the top tier last to stamp your final delivery.
+              </p>
+              <div class="tier-card-body" hidden>
+                <div class="tier-reveal-layout">
+                  <img class="tier-reveal-art" src="/assets/decorations/stamp.svg" alt="" width="68" height="54" aria-hidden="true">
+                  <div class="tier-reveal-copy">
+                    <span class="delivery-stamp" data-i18n="tier3Stamp">REDELIVERY READY • STAMPED</span>
+                    <p><strong data-i18n="tier3Message">Delivered successfully! Bhaiya says have a lovely day!</strong></p>
+                    <p data-i18n="tier3Sub">
+                      Fresh marigold petals and warm wishes packed on top. Use the navigation buttons above or your redelivery link to head onward.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Hidden Easter Egg Toasts -->
+          <div id="mouse-secret-toast" class="secret-toast" hidden>
+            <p class="secret-title">
+              <span aria-hidden="true">🐭</span>
+              <span data-i18n="mouseTitle">Secret Stamp Found: The Chutney Thief!</span>
+            </p>
+            <p data-i18n="mouseMessage">
+              Squeak! Little Mirchi the mouse hitched a ride behind the potli bag looking for mint chutney.
+            </p>
+          </div>
+
+          <div id="konami-secret-toast" class="secret-toast" hidden>
+            <p class="secret-title">
+              <span aria-hidden="true">🏅</span>
+              <span data-i18n="konamiTitle">Golden Bhaiya VIP Pass Unlocked!</span>
+            </p>
+            <p data-i18n="konamiMessage">
+              Secret sequence accepted! Bhaiya salutes your keyboard skills with extra marigold petals.
+            </p>
+          </div>
+
+          <div class="panel-footer-actions">
+            <button type="button" id="reset-btn" class="btn btn-chai" data-i18n="resetBtn">
+              Pack it again
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <nav class="footer-links" aria-label="Valid site destinations">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/projects">Projects</a>
+        <a href="/contact">Contact</a>
+      </nav>
+      <p>The Dabba Delivery Co. — Crafted with zero frameworks, vanilla JS, and stainless steel.</p>
+    </footer>
+  </div>
+</body>
+</html>

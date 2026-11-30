@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — The Dabba Delivery Co.</title>
+  <meta name="description" content="About The Wrong-Address Dabba: how an off-by-one address turned a 404 error into a three-tier tiffin experience.">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="bg-decorations" aria-hidden="true">
+    <img class="bg-float bg-float--receipt-1" src="/assets/decorations/receipt.svg" alt="">
+    <img class="bg-float bg-float--marigold-1" src="/assets/decorations/marigold.svg" alt="">
+    <img class="bg-float bg-float--chai" src="/assets/decorations/chai.svg" alt="">
+  </div>
+
+  <div class="page-shell">
+    <header class="site-header">
+      <a href="/" class="brand">
+        <img class="brand-mark" src="/assets/favicon.svg" alt="" width="38" height="38">
+        <span class="brand-text">
+          <span class="brand-name">The Dabba Delivery Co.</span>
+          <span class="brand-sub">Hot pages, zero-indexed routes</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/about" aria-current="page">About</a>
+        <a class="nav-link" href="/projects">Projects</a>
+        <a class="nav-link" href="/contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div>
+          <span class="status-pill status-pill--ok">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>About • HTTP 200</span>
+          </span>
+          <h1 class="hero-title">Why our bhaiya carries a three-tier dabba.</h1>
+          <p class="hero-subtitle">
+            Inspired by the legendary precision of Indian dabbawalas, we wondered: what happens on the rare morning a tiffin arrives one house off? Instead of leaving you staring at a cold dead end, bhaiya packs an apology, a route check, and a warm send-off.
+          </p>
+        </div>
+        <div class="hero-art">
+          <img src="/assets/bhaiya.svg" alt="Friendly delivery bhaiya holding an n-1 route slip" width="210" height="219">
+        </div>
+      </section>
+
+      <section class="card-grid" aria-label="Design principles">
+        <article class="info-card">
+          <div class="card-art-head">
+            <span class="tag-pill">True 404</span>
+            <img class="card-spot-art" src="/assets/decorations/receipt.svg" alt="" width="52" height="65" aria-hidden="true">
+          </div>
+          <h2>Genuine HTTP 404</h2>
+          <p>Missing URLs never disguise themselves behind fake HTTP 200 SPA fallbacks. Every nonexistent path delivers an authentic 404 status with root-relative assets.</p>
+        </article>
+        <article class="info-card">
+          <div class="card-art-head">
+            <span class="tag-pill">Smart Rescue</span>
+            <img class="card-spot-art" src="/assets/decorations/bicycle.svg" alt="" width="64" height="45" aria-hidden="true">
+          </div>
+          <h2>Off-by-One Empathy</h2>
+          <p>Typos like <code>abuot</code> or <code>projcts</code> are caught locally using URL normalization, keyword hints, and Levenshtein edit distance.</p>
+        </article>
+        <article class="info-card">
+          <div class="card-art-head">
+            <span class="tag-pill">Handcrafted</span>
+            <img class="card-spot-art" src="/assets/mouse.svg" alt="" width="58" height="58" aria-hidden="true">
+          </div>
+          <h2>Zero Bloat Craft</h2>
+          <p>Built exclusively with HTML5, CSS3, ES6+ vanilla JavaScript, custom SVGs, Web Audio synthesis, and an offline Service Worker.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/projects">Projects</a>
+        <a href="/contact">Contact</a>
+      </nav>
+      <p>The Dabba Delivery Co. — Crafted with care.</p>
+    </footer>
+  </div>
+</body>
+</html>
